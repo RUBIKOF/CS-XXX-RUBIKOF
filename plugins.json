@@ -212,10 +212,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=javenspanish.com&sz=%size%",
-    "fileHash": "sha256-7eb973c63ebdb4748737274f3e715f57a571f8a12c8f2d8f1d3b23959f19bab8",
+    "fileHash": "sha256-1079b31e09181ff976b30d1253aeed4c53318a80349f19b731a517b746433a18",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-XXX-RUBIKOF",
-    "fileSize": 328806,
+    "fileSize": 329102,
     "status": 1,
     "language": "es",
     "authors": [
