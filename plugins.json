@@ -402,10 +402,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=javdoe.sh&sz=%size%",
-    "fileHash": "sha256-bdf66277c930456605b469e69b46a246df190e7bfcd95d6c5200310e360ef327",
+    "fileHash": "sha256-0ec4d677b927c1dc7f12eb77e8df42267299ad3b86758ce6fd0040b708a5bb3a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-XXX-RUBIKOF",
-    "fileSize": 357455,
+    "fileSize": 359449,
     "status": 3,
     "language": "mx",
     "authors": [
