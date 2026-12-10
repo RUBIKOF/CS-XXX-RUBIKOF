@@ -421,11 +421,11 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=supjav.com&sz=%size%",
-    "fileHash": "sha256-cee44b2d9daf5791a9a5c7997d1ae4e5f4cb7b118e002d48227993a091ec60ee",
+    "fileHash": "sha256-fe71940e484b6b92561bda6c321c606e7695d5058e0b91c7c146032deea6cb81",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-XXX-RUBIKOF",
-    "fileSize": 18687,
-    "status": 3,
+    "fileSize": 371028,
+    "status": 1,
     "language": "es",
     "authors": [
       "RUBIKOF"
@@ -434,9 +434,9 @@
       "NSFW"
     ],
     "version": 1,
-    "internalName": "SupjavProbeProvider",
-    "description": "Diagnóstico temporal de Cloudflare para Supjav",
-    "url": "https://raw.githubusercontent.com/RUBIKOF/CS-XXX-RUBIKOF/main/SupjavProbeProvider.cs3",
-    "name": "SupjavProbeProvider"
+    "internalName": "SupJav",
+    "description": "JAV streaming desde SupJav",
+    "url": "https://raw.githubusercontent.com/RUBIKOF/CS-XXX-RUBIKOF/main/SupJav.cs3",
+    "name": "SupJav"
   }
 ]
