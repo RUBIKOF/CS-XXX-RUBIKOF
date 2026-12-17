@@ -481,12 +481,12 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=es.xgroovy.com&sz=%size%",
-    "fileHash": "sha256-8a6d74d1de48bd91f9bcf9b47be96902590db6e0b08f09094689f88534f42336",
+    "fileHash": "sha256-77d64d4256a1730bcf4ce0846e466d3b8923b45f0dfc00f7cca520b69d3bd353",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-XXX-RUBIKOF",
-    "fileSize": 375022,
+    "fileSize": 375032,
     "status": 1,
-    "language": "es",
+    "language": "mx",
     "authors": [
       "RUBIKOF"
     ],
